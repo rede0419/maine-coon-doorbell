@@ -1,1 +1,1 @@
-{"seq":13,"req":"TASK-20261228-2002","status":"REPORTED","assigned":"echo","ts":"2026-12-28T12:32:33.493Z"}
+{"seq": 14, "req": "TASK-20261228-2002", "status": "NEEDS_OWNER", "assigned": "owner", "ts": "2026-12-28T12:34:28Z"}
